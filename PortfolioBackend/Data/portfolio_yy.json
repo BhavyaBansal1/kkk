@@ -1,0 +1,43 @@
+{
+  "BalanceAmount": 9456,
+  "Holdings": [
+    {
+      "StockName": "tata",
+      "Quantity": 6,
+      "CurrentTime": 1779163452223,
+      "Type": "stock",
+      "Price": 94,
+      "AvgPrice": 90.67
+    }
+  ],
+  "Transactions": [
+    {
+      "StockName": "tata",
+      "Quantity": 2,
+      "Price": 89,
+      "Type": "Buy",
+      "CurrentTime": 1779163241568
+    },
+    {
+      "StockName": "tata",
+      "Quantity": 2,
+      "Price": 89,
+      "Type": "Buy",
+      "CurrentTime": 1779163242412
+    },
+    {
+      "StockName": "tata",
+      "Quantity": 1,
+      "Price": 94,
+      "Type": "Buy",
+      "CurrentTime": 1779163449676
+    },
+    {
+      "StockName": "tata",
+      "Quantity": 1,
+      "Price": 94,
+      "Type": "Buy",
+      "CurrentTime": 1779163452223
+    }
+  ]
+}
