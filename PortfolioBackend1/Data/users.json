@@ -1,0 +1,56 @@
+[
+  {
+    "Email": "bhavya",
+    "Password": "1234",
+    "Role": "Trader",
+    "Name": "bhavya"
+  },
+  {
+    "Email": "Vidheesha@gmail.com",
+    "Password": "123",
+    "Role": "Trader",
+    "Name": "Vidheesha"
+  },
+  {
+    "Email": "bhavyabansal1126@gmail.com",
+    "Password": "12",
+    "Role": "Trader",
+    "Name": "bhavyabansal1126"
+  },
+  {
+    "Email": "ritika",
+    "Password": "1234",
+    "Role": "Trader",
+    "Name": "ritika"
+  },
+  {
+    "Email": "ritika1",
+    "Password": "1234",
+    "Role": "Trader",
+    "Name": "ritika1"
+  },
+  {
+    "Email": "hh",
+    "Password": "1234",
+    "Role": "Trader",
+    "Name": "hh"
+  },
+  {
+    "Email": "yy",
+    "Password": "1234",
+    "Role": "Trader",
+    "Name": "yy"
+  },
+  {
+    "Email": "ee",
+    "Password": "12",
+    "Role": "NonTrader",
+    "Name": "ee"
+  },
+  {
+    "Email": "bha",
+    "Password": "1234",
+    "Role": "Trader",
+    "Name": "bha"
+  }
+]

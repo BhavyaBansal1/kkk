@@ -1,0 +1,36 @@
+{
+  "BalanceAmount": 1300,
+  "Holdings": [
+    {
+      "StockName": "tata",
+      "Quantity": 100,
+      "CurrentTime": 1779126100007,
+      "Type": "stock",
+      "Price": 87,
+      "AvgPrice": 87
+    }
+  ],
+  "Transactions": [
+    {
+      "StockName": "Microsoft",
+      "Quantity": 100,
+      "Price": 87,
+      "Type": "Buy",
+      "CurrentTime": 1779126072047
+    },
+    {
+      "StockName": "Microsoft",
+      "Quantity": 100,
+      "Price": 87,
+      "Type": "Sell",
+      "CurrentTime": 1779126081198
+    },
+    {
+      "StockName": "tata",
+      "Quantity": 100,
+      "Price": 87,
+      "Type": "Buy",
+      "CurrentTime": 1779126100007
+    }
+  ]
+}
